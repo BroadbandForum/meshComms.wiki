@@ -9,10 +9,10 @@ The Open Broadband - Multi Access Point project is expected to:
 
 Read the [Press Release](https://www.prnewswire.com/news-releases/new-open-source-initiative-led-by-broadband-forum-and-prpl-foundation-speeds-deployment-of-intelligent-wi-fi-mesh-networks-300732013.html).
 
-Read additional [Q&A info](./files/QA_prpl BBF open source initiative_2018.10.11b.pdf).
+Read additional [Q&A info](files/QA_prpl_BBF_open_source_initiative_2018.10.11b.pdf).
 
 # Participation
 
 Any company or individual interested in participating in this open source project must sign a Contributor License Agreement. If you are interested in contributing, please print, complete, and sign the below PDF document, then scan and email a PDF file of the signed Agreement to rmersh@broadband-forum.org. If necessary, send an original signed Agreement to Broadband Forum - 5177 Brandin Court - Fremont, CA 94538 - USA.
 
-Download the Agreement: [OB-MAP Project Participant Agreement](./files/bbf OB-MAP-PA final.pdf)
+Download the Agreement: [OB-MAP Project Participant Agreement](files/bbf_OB-MAP-PA_final.pdf)
