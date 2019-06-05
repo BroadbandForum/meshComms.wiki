@@ -6,7 +6,7 @@ The Open Broadband - Multi Access Point project will:
 
 * Identify and specify extensions to the Wi-Fi Alliance EasyMesh (R1 and R2) and Data Elements (R1 and R2) architecture and specifications. These extensions are designed to be useful to ISPs in their deployments of easyMesh technology.
 * Possibly supply some open source implementations of these extensions, built on top of the [prplMesh WFA MAP implementations](https://github.com/prplfoundation/prplMesh)
-* Possibly enhance meshComms open source IEEE 1905.1 implementations to support WFA EasyMesh and Data Elements and the extensions defined by OB-MAP.
+* Possibly enhance meshComms open source IEEE 1905.1 implementation to support WFA EasyMesh and Data Elements and the extensions defined by OB-MAP.
 
 Read the [Press Release](https://www.prnewswire.com/news-releases/new-open-source-initiative-led-by-broadband-forum-and-prpl-foundation-speeds-deployment-of-intelligent-wi-fi-mesh-networks-300732013.html).
 
